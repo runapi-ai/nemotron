@@ -1,0 +1,10 @@
+{
+  "name": "nemotron",
+  "version": "0.1.1",
+  "description": "RunAPI Nemotron skill for audio transcription workflows",
+  "skills": [
+    {
+      "path": "skills/nemotron/SKILL.md"
+    }
+  ]
+}
